@@ -1,0 +1,8 @@
+{
+  "appId": "com.nisha.frontpage2",
+  "appName": "NISHA FRONT PAGE-2",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true
+  }
+}
